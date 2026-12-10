@@ -21,6 +21,10 @@ export default function GameCard({ game }: { game: Game }) {
           <span className="rounded-full bg-white/15 px-3 py-1">{game.platform}</span>
         </div>
 
+        <p className="text-sm text-white/70">
+            {game.reviewCount} {game.reviewCount === 1 ? "review" : "reviews"}
+        </p>
+
         <p className="text-xl">${game.price.toFixed(2)}</p>
 
         <Link

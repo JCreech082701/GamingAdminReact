@@ -38,4 +38,5 @@ export interface Game {
   genre: Genre
   gamerRating: GamerRating
   reviews?: Review[] // only returned by GET api/games/{id}
+  reviewCount: number // published reviews, only filled in by GET api/games
 }
