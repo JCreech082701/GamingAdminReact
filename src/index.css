@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* Same look as the GamingAdmin MVC site: dark gaming background, bold Franklin Gothic text */
+body {
+  background-image: url('/images/background.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: #fff;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: bold;
+}
